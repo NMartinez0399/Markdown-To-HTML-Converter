@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    background-color: #fffff0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+#container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.box {
+    flex: 1;
+    min-width: 300px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.box h2 {
+    margin-top: 0;
+    color: #555;
+    font-size: 1.2em;
+}
+
+.content {
+    width: 100%;
+    height: 200px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    resize: vertical;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+#html-output, #html-preview {
+    height: 200px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: left;
+    overflow-y: auto;
+    background: #fafafa;
+}
+
+#html-output {
+    font-family: monospace;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+/* Image styling in preview */
+#html-preview img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 5px 0;
+    border-radius: 4px;
+}
+
+/* Link styling in preview */
+#html-preview a {
+    color: #0066cc;
+    text-decoration: none;
+    word-wrap: break-word;
+}
+
+#html-preview a:hover {
+    text-decoration: underline;
+}
+
+/* Blockquote styling in preview */
+#html-preview blockquote {
+    margin: 10px 0;
+    padding: 10px 15px;
+    border-left: 4px solid #ccc;
+    background-color: #f5f5f5;
+    font-style: italic;
+    color: #555;
+}
+
+.instructions {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.instructions h3 {
+    margin-top: 0;
+    color: #555;
+}
+
+.instructions p {
+    margin: 8px 0;
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    #container {
+        flex-direction: column;
+    }
+    
+    .box {
+        min-width: 100%;
+    }
+}

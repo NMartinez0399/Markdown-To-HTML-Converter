@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Markdown to HTML Converter</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <h1>Markdown to HTML Converter</h1>
+    <div id="container">
+        <div class="box">
+            <h2>Markdown Input:</h2>
+            <textarea id="markdown-input" class="content" placeholder="Enter your markdown here..."></textarea>
+        </div>
+        <div class="box">
+            <h2>Raw HTML Output:</h2>
+            <div id="html-output"></div>
+        </div>
+        <div class="box">
+            <h2>HTML Preview:</h2>
+            <div id="html-preview"></div>
+        </div>
+    </div>
+
+    <div class="instructions">
+        <h3>Instructions:</h3>
+        <p>Plain text will be converted to a p tag</p>
+        <p>Type in # to convert text into a Title 1 tag (must start with # )</p>
+        <p>Type in ## to convert text into a Title 2 tag (must start with ## )</p>
+        <p>Type in ### to convert text into a Title 3 tag (must start with ### )</p>
+        <p>Type in **text** or __text__ for bold text</p>
+        <p>Type in *text* or _text_ for italic text</p>
+        <p>Type in ![alt-text](image-source) for images</p>
+        <p>Type in [link text](URL) for links</p>
+        <p>Type in > text for blockquotes (must start with > )</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
